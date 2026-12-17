@@ -8,17 +8,31 @@ Students submit transcript requests and track them by reference. Registrar staff
 
 ## Group A members
 
-| Group member | Registration number |
-| --- | --- |
-| Byamugisha Alban | 2025/BSE/062/PS |
-| Akisimire Timothy | 2025/BSE/031/PS |
-| Odongo Emmanuel Bilal | 2025/BSE/142/PS |
-| Mumbere Edwin | 2025/BSE/112/PS |
-| Tibamanya Davis | 2025/BSE/172/PS |
-| Asuma Kadde Kevin | 2025/BSE/045/PS |
-| Ocero Brian | 2025/BSE/141/PS |
-| Nsubuga Francis | 2025/BSE/243/PS |
-| Arusio Simon Peter | 2025/BSE/041/PS |
+| Group member |
+| --- |
+| Byamugisha Alban |
+| Akisimire Timothy |
+| Odongo Emmanuel Bilal |
+| Mumbere Edwin |
+| Tibamanya Davis |
+| Asuma Kadde Kevin |
+| Ocero Brian |
+| Nsubuga Francis |
+| Arusio Simon Peter |
+
+## Tech stack
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/icons/nodedotjs.svg" width="36" height="36" alt=""><br>Node.js</td>
+    <td align="center"><img src="docs/icons/express.svg" width="36" height="36" alt=""><br>Express</td>
+    <td align="center"><img src="docs/icons/sqlite.svg" width="36" height="36" alt=""><br>SQLite</td>
+    <td align="center"><img src="docs/icons/javascript.svg" width="36" height="36" alt=""><br>JavaScript</td>
+    <td align="center"><img src="docs/icons/html5.svg" width="36" height="36" alt=""><br>HTML</td>
+    <td align="center"><img src="docs/icons/css.svg" width="36" height="36" alt=""><br>CSS</td>
+    <td align="center"><img src="docs/icons/postman.svg" width="36" height="36" alt=""><br>Postman</td>
+  </tr>
+</table>
 
 ## Local setup
 
