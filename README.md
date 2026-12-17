@@ -20,6 +20,20 @@ Students submit transcript requests and track them by reference. Registrar staff
 | Nsubuga Francis |
 | Arusio Simon Peter |
 
+## Tech stack
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/icons/nodedotjs.svg" width="36" height="36" alt=""><br>Node.js</td>
+    <td align="center"><img src="docs/icons/express.svg" width="36" height="36" alt=""><br>Express</td>
+    <td align="center"><img src="docs/icons/sqlite.svg" width="36" height="36" alt=""><br>SQLite</td>
+    <td align="center"><img src="docs/icons/javascript.svg" width="36" height="36" alt=""><br>JavaScript</td>
+    <td align="center"><img src="docs/icons/html5.svg" width="36" height="36" alt=""><br>HTML</td>
+    <td align="center"><img src="docs/icons/css.svg" width="36" height="36" alt=""><br>CSS</td>
+    <td align="center"><img src="docs/icons/postman.svg" width="36" height="36" alt=""><br>Postman</td>
+  </tr>
+</table>
+
 ## Local setup
 
 Use Node.js 22.13 or later. In this directory run:
